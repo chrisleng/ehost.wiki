@@ -2,7 +2,7 @@
 ## Table of Content 
 
 ### 1. Installation and Quick Start
-* 1.1 Prerequisites
+* [1.1 Prerequisites](https://github.com/chrisleng/ehost/wiki/1.1_Prerequisites)
 * 1.2 Launching eHOST
 * 1.3 Assign Workspace and Project
 * 1.3.1 Assign Workspace
