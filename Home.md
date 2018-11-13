@@ -17,7 +17,8 @@
 1.6.2 Assign Attribute
 1.6.3 Create Relationship 
 1.7 Save Annotations
-2. Basic Features 
+
+### 2. Basic Features 
 2.1 Workspace and Project 
 2.2 Viewer 
 2.3 Editor 
@@ -28,7 +29,8 @@
 2.5.4 Add/Delete/Modify Relationship 
 2.6 Assign Annotator 
 2.7 Save Annotations
-3. Advanced Features 
+
+### 3. Advanced Features 
 3.1 Annotation Review and Curation
 3.2 Annotation Profile
 3.2.1 Generating Graph of Position Indicated
@@ -36,8 +38,10 @@
 3.4 Oracle (Annotations Like Me)
 3.5 IAA Reports
 3.6 Adjudication Mode
-4. Beyond Manual Annotation 
+
+### 4. Beyond Manual Annotation 
 4.1 Generate Pre-annotations using Custom Dictionary
 4.2 Generate Pre-annotations using Regular Expression
 4.3 ConTEXT algorithm
-5. Glossary
+
+### 5. Glossary
