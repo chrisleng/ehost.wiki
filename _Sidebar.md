@@ -5,4 +5,5 @@
 1 Installation and Quick Start
 
 [1.1 Prerequisites](https://github.com/chrisleng/ehost/wiki/1.1_Prerequisites)
-[1.2 Launching eHost]()
+
+[1.2 Launching eHost](https://github.com/chrisleng/ehost/wiki/1.2_Launching_eHost)
