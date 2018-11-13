@@ -4,7 +4,7 @@
 ### 1. Installation and Quick Start
 * [1.1 Prerequisites](https://github.com/chrisleng/ehost/wiki/1.1_Prerequisites)
 * [1.2 Launching eHOST](https://github.com/chrisleng/ehost/wiki/1.2_Launching_eHost)
-* 1.3 Assign Workspace and Project
+* [1.3 Assign Workspace and Project](https://github.com/chrisleng/ehost/wiki/1.3_Assign_Workspace_and_Project)
 * 1.3.1 Assign Workspace
 * 1.3.2 Create a Project
 * 1.4 Load Documents
