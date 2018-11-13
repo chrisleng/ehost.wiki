@@ -7,7 +7,7 @@
 * [1.3 Assign Workspace and Project](https://github.com/chrisleng/ehost/wiki/1.3_Assign_Workspace_and_Project)
 * [1.3.1 Assign Workspace](https://github.com/chrisleng/ehost/wiki/1.3_Assign_Workspace_and_Project)
 * [1.3.2 Create a Project](https://github.com/chrisleng/ehost/wiki/1.3.2_Create_Project)
-* 1.4 Load Documents
+* [1.4 Load Documents](https://github.com/chrisleng/ehost/wiki/1.4_Load-Documents)
 * 1.5 Create Annotation Schema
 * 1.5.1 Define Classes 
 * 1.5.2 Define Attributes
