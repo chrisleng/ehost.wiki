@@ -1,16 +1,16 @@
 # Welcome to the ehost wiki!
 ## Table of Content 
 
-1. Installation and Quick Start
-1.1 Prerequisites
-1.2 Launching eHOST
-1.3 Assign Workspace and Project
-1.3.1 Assign Workspace
-1.3.2 Create a Project
-1.4 Load Documents
-1.5 Create Annotation Schema
-1.5.1 Define Classes 
-1.5.2 Define Attributes
+### 1. Installation and Quick Start
+* 1.1 Prerequisites
+* 1.2 Launching eHOST
+* 1.3 Assign Workspace and Project
+* 1.3.1 Assign Workspace
+* 1.3.2 Create a Project
+* 1.4 Load Documents
+* 1.5 Create Annotation Schema
+* 1.5.1 Define Classes 
+* 1.5.2 Define Attributes
 1.5.3 Define Relationships
 1.6 Create Annotations 
 1.6.1 Create Class Annotation
