@@ -5,4 +5,44 @@
 **1 Installation and Quick Start**
 * [1.1 Prerequisites](https://github.com/chrisleng/ehost/wiki/1.1_Prerequisites)
 * [1.2 Launching eHost](https://github.com/chrisleng/ehost/wiki/1.2_Launching_eHost)
-* [1.3 1.3 Assign Workspace and Project](https://github.com/chrisleng/ehost/wiki/1.3_Assign_Workspace_and_Project)
+* [1.3 1Assign Workspace and Project] 
+* 1.3.1 Assign Workspace (https://github.com/chrisleng/ehost/wiki/1.3_Assign_Workspace_and_Project)
+* 1.3.2 Create a Project
+* 1.4 Load Documents
+* 1.5 Create Annotation Schema
+* 1.5.1 Define Classes
+* 1.5.2 Define Attributes
+* 1.5.3 Define Relationships
+* 1.6 Create Annotations
+* 1.6.1 Create Class Annotation
+* 1.6.2 Assign Attribute
+* 1.6.3 Create Relationship
+* 1.7 Save Annotations
+
+2. Basic Features
+* 2.1 Workspace and Project
+* 2.2 Viewer
+* 2.3 Editor
+* 2.4 Import Annotations
+* 2.5.1 Add/Delete/Modify Annotations
+* 2.5.2 Add/Delete/Modify Class
+* 2.5.3 Add/Delete/Modify Attributes and Values
+* 2.5.4 Add/Delete/Modify Relationship
+* 2.6 Assign Annotator
+* 2.7 Save Annotations
+
+3. Advanced Features
+* 3.1 Annotation Review and Curation
+* 3.2 Annotation Profile
+* 3.2.1 Generating Graph of Position Indicated
+* 3.3 Error Checking
+* 3.4 Oracle (Annotations Like Me)
+* 3.5 IAA Reports
+* 3.6 Adjudication Mode
+
+4. Beyond Manual Annotation
+* 4.1 Generate Pre-annotations using Custom Dictionary
+* 4.2 Generate Pre-annotations using Regular Expression
+* 4.3 ConTEXT algorithm
+
+5. Glossary
