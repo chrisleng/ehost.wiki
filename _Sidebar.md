@@ -10,7 +10,7 @@
 * [1.3.2 Create a Project](https://github.com/chrisleng/ehost/wiki/1.3.2_Create_Project)
 * [1.4 Load Documents](https://github.com/chrisleng/ehost/wiki/1.4_Load-Documents)
 * [1.5 Create Annotation Schema](https://github.com/chrisleng/ehost/wiki/1.5.1_Define_Classes)
-* [1.5.1 Define Classes]
+* [1.5.1 Define Classes](https://github.com/chrisleng/ehost/wiki/1.5.1_Define_Classes)
 * [1.5.2 Define Attributes]
 * [1.5.3 Define Relationships]
 * [1.6 Create Annotations]
