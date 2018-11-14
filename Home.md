@@ -22,7 +22,7 @@
 * [2.1 Workspace and Project](https://github.com/chrisleng/ehost/wiki/2-Basic-Features) 
 * [2.2 Viewer](https://github.com/chrisleng/ehost/wiki/2.2-Viewer)
 * [2.3 Editor](https://github.com/chrisleng/ehost/wiki/2.3-Editor)
-* [2.4 Import Annotations]
+* [2.4 Import Annotations](https://github.com/chrisleng/ehost/wiki/2.4-Import-Annotations)
 * [2.5 Annotation Operations]
   * 2.5.1 Add/Delete/Modify Annotations
   * 2.5.2 Add/Delete/Modify Class 
