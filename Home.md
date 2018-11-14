@@ -32,7 +32,7 @@
 * [2.7 Save Annotations](https://github.com/chrisleng/ehost/wiki/2.7-Save-Annotations)
 
 ### [3. Advanced Features ]
-* [3.1 Annotation Review and Curation]
+* [3.1 Annotation Review and Curation](https://github.com/chrisleng/ehost/wiki/3.1-Annotation-Review-and-Curation)
 * [3.2 Annotation Profile]
   * [3.2.1 Generating Graph of Position Indicated]
 * [3.3 Error Checking] 
