@@ -1,9 +1,9 @@
 # 2 Basic Features
 ## 2.1	Workspace and Project
 
-Different annotation tasks and projects are accessed via Workspace and Project panel in eHOST. User could switch between two most recent workspace paths. There could be multiple projects within each workspace. This allows user to easily switch between different annotation projects.
+*  Different annotation tasks and projects are accessed via Workspace and Project panel in eHOST. User could switch between two most recent workspace paths. There could be multiple projects within each workspace. This allows user to easily switch between different annotation projects.
 
-![](https://github.com/chrisleng/ehost/blob/master/res/2.1-1.png)
+   ![](https://github.com/chrisleng/ehost/blob/master/res/2.1-1.png)
 
 
 ### 2.1.1 Change WorkSpace
