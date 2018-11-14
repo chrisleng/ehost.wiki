@@ -34,7 +34,7 @@
 3. Advanced Features
 * [3.1 Annotation Review and Curation](https://github.com/chrisleng/ehost/wiki/3.1-Annotation-Review-and-Curation)
 * [3.2 Annotation Profile](https://github.com/chrisleng/ehost/wiki/3.2-Annotation-Profile)
-* [3.2.1 Generating Graph of Position Indicated]
+* [3.2.1 Generating Graph of Position Indicated](https://github.com/chrisleng/ehost/wiki/3.2.1-Generating-Graph-Reports-of-Position-Indicated)
 * [3.3 Error Checking]
 * [3.4 Oracle (Annotations Like Me)]
 * [3.5 IAA Reports]
