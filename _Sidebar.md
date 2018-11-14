@@ -20,7 +20,7 @@
 * [1.7 Save Annotations](https://github.com/chrisleng/ehost/wiki/1.7-Save-Annotations)
 
 2. Basic Features
-* [2.1 Workspace and Project]
+* [2.1 Workspace and Project](https://github.com/chrisleng/ehost/wiki/2-Basic-Features)
 * [2.2 Viewer]
 * [2.3 Editor]
 * [2.4 Import Annotations]
