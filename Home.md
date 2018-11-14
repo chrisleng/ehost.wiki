@@ -25,24 +25,24 @@
 * [2.4 Import Annotations](https://github.com/chrisleng/ehost/wiki/2.4-Import-Annotations)
 * [2.5 Annotation Operations] 
   * [2.5.1 Add/Delete/Modify Annotations](https://github.com/chrisleng/ehost/wiki/2.5-Add-Delete-Modify-Annotations,-Class,-Attributes-and-Relationships)
-  * 2.5.2 Add/Delete/Modify Class 
-  * 2.5.3 Add/Delete/Modify Attributes and Values
-  * 2.5.4 Add/Delete/Modify Relationship 
-* 2.6 Assign Annotator 
-* 2.7 Save Annotations
+  * [2.5.2 Add/Delete/Modify Class](https://github.com/chrisleng/ehost/wiki/2.5.2-Add-Delete-Modify-Class)
+  * [2.5.3 Add/Delete/Modify Attributes and Values]
+  * [2.5.4 Add/Delete/Modify Relationship]
+* [2.6 Assign Annotator] 
+* [2.7 Save Annotations]
 
-### 3. Advanced Features 
-* 3.1 Annotation Review and Curation
-* 3.2 Annotation Profile
-  * 3.2.1 Generating Graph of Position Indicated
-* 3.3 Error Checking 
-* 3.4 Oracle (Annotations Like Me)
-* 3.5 IAA Reports
-* 3.6 Adjudication Mode
+### [3. Advanced Features ]
+* [3.1 Annotation Review and Curation]
+* [3.2 Annotation Profile]
+  * [3.2.1 Generating Graph of Position Indicated]
+* [3.3 Error Checking] 
+* [3.4 Oracle (Annotations Like Me)]
+* [3.5 IAA Reports]
+* [3.6 Adjudication Mode]
 
-### 4. Beyond Manual Annotation 
-* 4.1 Generate Pre-annotations using Custom Dictionary
-* 4.2 Generate Pre-annotations using Regular Expression
-* 4.3 ConTEXT algorithm
+### [4. Beyond Manual Annotation] 
+* [4.1 Generate Pre-annotations using Custom Dictionary]
+* [4.2 Generate Pre-annotations using Regular Expression]
+* [4.3 ConTEXT algorithm]
 
-### 5. Glossary
+### [5. Glossary]
