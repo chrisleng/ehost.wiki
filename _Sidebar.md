@@ -38,7 +38,7 @@
 * [3.3 Error Checking](https://github.com/chrisleng/ehost/wiki/3.3-Error-Checking)
 * [3.4 Oracle (Annotations Like Me)](https://github.com/chrisleng/ehost/wiki/3.4-Oracle-Mode)
 * [3.5 IAA Reports](https://github.com/chrisleng/ehost/wiki/3.5-IAA-Report)
-* [3.6 Adjudication Mode]
+* [3.6 Adjudication Mode](https://github.com/chrisleng/ehost/wiki/3.6-Adjudication-Mode)
 
 4. Beyond Manual Annotation
 * [4.1 Generate Pre-annotations using Custom Dictionary]
