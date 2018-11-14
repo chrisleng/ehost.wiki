@@ -23,17 +23,17 @@
 * 2.2 Viewer 
 * 2.3 Editor 
 * 2.4 Import Annotations
-* 2.5.1 Add/Delete/Modify Annotations
-* 2.5.2 Add/Delete/Modify Class 
-* 2.5.3 Add/Delete/Modify Attributes and Values
-* 2.5.4 Add/Delete/Modify Relationship 
+  * 2.5.1 Add/Delete/Modify Annotations
+  * 2.5.2 Add/Delete/Modify Class 
+  * 2.5.3 Add/Delete/Modify Attributes and Values
+  * 2.5.4 Add/Delete/Modify Relationship 
 * 2.6 Assign Annotator 
 * 2.7 Save Annotations
 
 ### 3. Advanced Features 
 * 3.1 Annotation Review and Curation
 * 3.2 Annotation Profile
-* 3.2.1 Generating Graph of Position Indicated
+  * 3.2.1 Generating Graph of Position Indicated
 * 3.3 Error Checking 
 * 3.4 Oracle (Annotations Like Me)
 * 3.5 IAA Reports
