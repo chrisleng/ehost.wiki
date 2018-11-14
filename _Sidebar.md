@@ -28,7 +28,7 @@
 * [2.5.2 Add/Delete/Modify Class]()
 * [2.5.3 Add/Delete/Modify Attributes and Values](https://github.com/chrisleng/ehost/wiki/2.5.3-Add-Delete-Modify-Attributes-and-Values)
 * [2.5.4 Add/Delete/Modify Relationship](https://github.com/chrisleng/ehost/wiki/2.5.4-Add-Delete-Modify-Relationships)
-* [2.6 Assign Annotator]
+* [2.6 Assign Annotator](https://github.com/chrisleng/ehost/wiki/2.6-Assign-Annotator)
 * [2.7 Save Annotations]
 
 3. Advanced Features
