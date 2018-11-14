@@ -37,7 +37,7 @@
   * [3.2.1 Generating Graph of Position Indicated](https://github.com/chrisleng/ehost/wiki/3.2.1-Generating-Graph-Reports-of-Position-Indicated)
 * [3.3 Error Checking](https://github.com/chrisleng/ehost/wiki/3.3-Error-Checking)
 * [3.4 Oracle (Annotations Like Me)](https://github.com/chrisleng/ehost/wiki/3.4-Oracle-Mode)
-* [3.5 IAA Reports]
+* [3.5 IAA Reports](https://github.com/chrisleng/ehost/wiki/3.5-IAA-Report)
 * [3.6 Adjudication Mode]
 
 ### [4. Beyond Manual Annotation] 
