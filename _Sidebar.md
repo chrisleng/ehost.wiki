@@ -15,7 +15,7 @@
 * [1.5.3 Define Relationships](https://github.com/chrisleng/ehost/wiki/1.5.3_Define_Relationships)
 * [1.6 Create Annotations](https://github.com/chrisleng/ehost/wiki/1.6_Create_Annotations)
 * [1.6.1 Create Class Annotation](https://github.com/chrisleng/ehost/wiki/1.6_Create_Annotations)
-* [1.6.2 Assign Attribute]
+* [1.6.2 Assign Attribute](https://github.com/chrisleng/ehost/wiki/1.6.2_Assign_Attribute)
 * [1.6.3 Create Relationship]
 * [1.7 Save Annotations]
 
