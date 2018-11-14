@@ -6,16 +6,16 @@
 * [1.2 Launching eHOST](https://github.com/chrisleng/ehost/wiki/1.2_Launching_eHost)
 * [1.3 Assign Workspace and Project](https://github.com/chrisleng/ehost/wiki/1.3_Assign_Workspace_and_Project)
   * [1.3.1 Assign Workspace](https://github.com/chrisleng/ehost/wiki/1.3_Assign_Workspace_and_Project)
-   * [1.3.2 Create a Project](https://github.com/chrisleng/ehost/wiki/1.3.2_Create_Project)
+  * [1.3.2 Create a Project](https://github.com/chrisleng/ehost/wiki/1.3.2_Create_Project)
 * [1.4 Load Documents](https://github.com/chrisleng/ehost/wiki/1.4_Load-Documents)
 * [1.5 Create Annotation Schema](https://github.com/chrisleng/ehost/wiki/1.5.1_Define_Classes)
-* [1.5.1 Define Classes](https://github.com/chrisleng/ehost/wiki/1.5.1_Define_Classes) 
-* [1.5.2 Define Attributes](https://github.com/chrisleng/ehost/wiki/1.5.2_Define_Attributes)
-* [1.5.3 Define Relationships](https://github.com/chrisleng/ehost/wiki/1.5.3_Define_Relationships)
+ * [1.5.1 Define Classes](https://github.com/chrisleng/ehost/wiki/1.5.1_Define_Classes) 
+ * [1.5.2 Define Attributes](https://github.com/chrisleng/ehost/wiki/1.5.2_Define_Attributes)
+ * [1.5.3 Define Relationships](https://github.com/chrisleng/ehost/wiki/1.5.3_Define_Relationships)
 * [1.6 Create Annotations](https://github.com/chrisleng/ehost/wiki/1.6_Create_Annotations)
-* [1.6.1 Create Class Annotation](https://github.com/chrisleng/ehost/wiki/1.6_Create_Annotations)
-* [1.6.2 Assign Attribute](https://github.com/chrisleng/ehost/wiki/1.6.2_Assign_Attribute)
-* [1.6.3 Create Relationship ]
+ * [1.6.1 Create Class Annotation](https://github.com/chrisleng/ehost/wiki/1.6_Create_Annotations)
+ * [1.6.2 Assign Attribute](https://github.com/chrisleng/ehost/wiki/1.6.2_Assign_Attribute)
+ * [1.6.3 Create Relationship ]
 * [1.7 Save Annotations]
 
 ### 2. Basic Features 
